@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+ENV/
+.pytest_cache/
+.coverage
+uploads/*
+!uploads/.gitkeep
+dataset/
+checkpoints/last_model.pth
+*.pkl
+*.log
+.idea/
+.vscode/

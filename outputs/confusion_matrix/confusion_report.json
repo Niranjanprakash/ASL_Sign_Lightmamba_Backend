@@ -1,0 +1,86 @@
+[
+    {
+        "class_a": "cool",
+        "class_b": "thin",
+        "a_predicted_as_b": 2,
+        "b_predicted_as_a": 0,
+        "combined_score": 2
+    },
+    {
+        "class_a": "cousin",
+        "class_b": "drink",
+        "a_predicted_as_b": 2,
+        "b_predicted_as_a": 0,
+        "combined_score": 2
+    },
+    {
+        "class_a": "candy",
+        "class_b": "who",
+        "a_predicted_as_b": 2,
+        "b_predicted_as_a": 0,
+        "combined_score": 2
+    },
+    {
+        "class_a": "before",
+        "class_b": "who",
+        "a_predicted_as_b": 1,
+        "b_predicted_as_a": 0,
+        "combined_score": 1
+    },
+    {
+        "class_a": "before",
+        "class_b": "cousin",
+        "a_predicted_as_b": 1,
+        "b_predicted_as_a": 0,
+        "combined_score": 1
+    },
+    {
+        "class_a": "before",
+        "class_b": "help",
+        "a_predicted_as_b": 1,
+        "b_predicted_as_a": 0,
+        "combined_score": 1
+    },
+    {
+        "class_a": "thin",
+        "class_b": "who",
+        "a_predicted_as_b": 1,
+        "b_predicted_as_a": 0,
+        "combined_score": 1
+    },
+    {
+        "class_a": "thin",
+        "class_b": "help",
+        "a_predicted_as_b": 1,
+        "b_predicted_as_a": 0,
+        "combined_score": 1
+    },
+    {
+        "class_a": "drink",
+        "class_b": "who",
+        "a_predicted_as_b": 1,
+        "b_predicted_as_a": 0,
+        "combined_score": 1
+    },
+    {
+        "class_a": "go",
+        "class_b": "drink",
+        "a_predicted_as_b": 1,
+        "b_predicted_as_a": 0,
+        "combined_score": 1
+    },
+    {
+        "class_a": "computer",
+        "class_b": "help",
+        "a_predicted_as_b": 1,
+        "b_predicted_as_a": 0,
+        "combined_score": 1
+    },
+    {
+        "class_a": "candy",
+        "class_b": "drink",
+        "a_predicted_as_b": 1,
+        "b_predicted_as_a": 0,
+        "combined_score": 1
+    }
+]
